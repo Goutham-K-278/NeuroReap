@@ -1,0 +1,18 @@
+[package]
+name = "hush-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Pure, zero-dependency policy, safety ledger, actuator, checkpoint, supervisor, and CLI for Hush"
+
+[features]
+default = []
+# Compiled ONLY into chaos/test builds (never in release, §9 P2 item 4).
+fault-injection = []
+
+[lints]
+workspace = true
+
+[dependencies]
+# Intentionally zero external dependencies (ADR-8, §4.7).

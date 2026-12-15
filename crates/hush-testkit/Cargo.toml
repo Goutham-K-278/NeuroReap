@@ -1,0 +1,16 @@
+[package]
+name = "hush-testkit"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Deterministic FakeOsApi and fault-injection helpers for testing Hush without Windows"
+
+[lints]
+workspace = true
+
+[dependencies]
+hush-core = { path = "../hush-core" }
+
+[features]
+fault-injection = ["hush-core/fault-injection"]
